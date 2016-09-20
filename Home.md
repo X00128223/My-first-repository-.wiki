@@ -11,3 +11,5 @@ Welcome to the My-first-repository- wiki!
 7. Implement project management methods
 
 >Software Quality Assurance and Testing-FT
+
+    qwertyuiopasdfghjklzxcvbnm
