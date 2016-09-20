@@ -2,6 +2,8 @@ Welcome to the My-first-repository- wiki!
 
 # On successful completion of this module the learner will be able to:
 
+![My Unicorn](https://github.com/unicorn.png).
+
 1. Articulate the concept of quality in software
 2. Manage the software defect process
 3. Devise and implement unit tests
