@@ -13,3 +13,6 @@ Welcome to the My-first-repository- wiki!
 >Software Quality Assurance and Testing-FT
 
     qwertyuiopasdfghjklzxcvbnm
+
+## Assessment:
+### – 100% Continuous Assessment
